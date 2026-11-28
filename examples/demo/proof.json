@@ -1,0 +1,17 @@
+{
+  "index": 2,
+  "leaf_hash": "e6513eb4a39e80d599c3d419ef4425f8ae60261fbb71e4be28d3292732a76438",
+  "root": "de4acf016d7f8b2e6bf166998c002d88fbf410cb718fd627235aebb196e085da",
+  "count": 4,
+  "path": [
+    {
+      "hash": "9dc24ffbbe9abd6a3bd7ad572d73e9d5f2b4a47a44b7850fee04198b193b7f4c",
+      "side": "right"
+    },
+    {
+      "hash": "98909f5f0dbb1a91ae4940592090f1e1d2d0871636cd2ada3a4445ab66cc73c4",
+      "side": "left"
+    }
+  ],
+  "receipt_hash": "8d8aad43fd576512ec4c0c84b47df7464e0bfe5178d86a3269aae2b6a3fdcb13"
+}

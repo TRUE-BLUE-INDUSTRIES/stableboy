@@ -1,0 +1,5 @@
+{"type":"tool_call","name":"economic_commitment","arguments":{"seq":0,"actor":"True Blue Industries","counterparty":"Cascade Concrete","action":"quote","amount_minor":12500000,"currency":"USD","reference":"BID-2026-014","receipt_hash":"32bf816254d15cf1"}}
+{"type":"tool_call","name":"economic_commitment","arguments":{"seq":1,"actor":"True Blue Industries","counterparty":"Cascade Concrete","action":"purchase_order","amount_minor":12500000,"currency":"USD","reference":"PO-2026-088","receipt_hash":"3330c1344a35d211"}}
+{"type":"tool_call","name":"economic_commitment","arguments":{"seq":2,"actor":"True Blue Industries","counterparty":"Cascade Concrete","action":"change_order","amount_minor":875000,"currency":"USD","reference":"CO-2026-003","receipt_hash":"57d80bd3d587a618"}}
+{"type":"tool_call","name":"economic_commitment","arguments":{"seq":3,"actor":"Cascade Concrete","counterparty":"True Blue Industries","action":"invoice","amount_minor":13375000,"currency":"USD","reference":"INV-2026-117","receipt_hash":"5cea4360a14bb044"}}
+{"type":"assistant","content":"4 economic commitments recorded in an append-only, hash-chained ledger.","citations":[]}

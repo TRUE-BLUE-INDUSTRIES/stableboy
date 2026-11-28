@@ -1,0 +1,14 @@
+{
+  "max_amount_minor": 50000000,
+  "allowed_currencies": [
+    "USD"
+  ],
+  "allowed_actions": [
+    "quote",
+    "purchase_order",
+    "change_order",
+    "invoice"
+  ],
+  "require_evidence": false,
+  "require_terms": false
+}
