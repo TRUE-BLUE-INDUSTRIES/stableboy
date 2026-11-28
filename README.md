@@ -223,6 +223,19 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). `src/` stays stdlib-only, every
 behavior change ships with tests, and any change to canonical serialization
 requires a compatibility note.
 
+## The stack
+
+These repos are one body of work joined by a shared JSONL trace format. An
+agent runs against tools, retrieves from documents, gets evaluated and gated,
+has its commitments notarized, and produces a reviewable artifact.
+
+- [mcp-rail](https://github.com/TRUE-BLUE-INDUSTRIES/mcp-rail) — MCP client + tool-calling agent loop
+- [specground](https://github.com/TRUE-BLUE-INDUSTRIES/specground) — grounded retrieval with enforced citations
+- [hungry-hippa](https://github.com/TRUE-BLUE-INDUSTRIES/hungry-hippa) — local-first MCP memory runtime
+- [tracegate](https://github.com/TRUE-BLUE-INDUSTRIES/tracegate) — eval + governance gates
+- [traceviz](https://github.com/TRUE-BLUE-INDUSTRIES/traceviz) — self-contained HTML trace reports
+- [specclerk](https://github.com/TRUE-BLUE-INDUSTRIES/specclerk) — as-of-date authority resolution for versioned construction documents
+
 ## License
 
 MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Dennis Rotherham / True Blue Industries.
